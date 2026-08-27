@@ -1,4 +1,9 @@
-<h1 align="center">Datagrove</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/datagrove-wordmark-dark.png" />
+    <img alt="Datagrove" src="./assets/datagrove-wordmark-light.png" width="420" />
+  </picture>
+</h1>
 
 <p align="center">
   A development and engineering agency in Amsterdam.<br />
@@ -49,7 +54,5 @@ Most of our work lives in private client repos. What generalises, we publish.
 </p>
 
 ### Work with us
-
-Curious whether we can help? 30 minutes over Google Meet, honest answer, no obligations.
 
 **[datagrove.nl](https://datagrove.nl)** &nbsp;·&nbsp; **[info@datagrove.nl](mailto:info@datagrove.nl)** &nbsp;·&nbsp; **[Careers](https://datagrove.nl/vacatures)**

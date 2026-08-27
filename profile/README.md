@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/datagrove-wordmark-dark-v2.png" />
-    <img alt="Datagrove" src="./assets/datagrove-wordmark-light-v2.png" width="420" />
+    <img alt="Datagrove" src="./assets/datagrove-logo-card-v3.png" width="420" />
   </picture>
 </h1>
 
